@@ -1,7 +1,7 @@
 {
- "name": "열두 제자: 성경퀴즈 모험",
- "short_name": "열두 제자",
- "description": "퀴즈로 마귀를 물리치고 열두 제자와 함께 천국까지! 설치 없이 바로 시작해요.",
+ "name": "열두 제자 · The Twelve",
+ "short_name": "The Twelve",
+ "description": "성경퀴즈로 떠나는 천국 가는 길. A free Bible quiz adventure with the twelve disciples. No install needed.",
  "lang": "ko",
  "id": "./",
  "start_url": "./",
